@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Google AI Studio App</title>
+  </head>
+  <body>
+    <script>
+      window.addEventListener('error', function(e) {
+        document.body.innerHTML = '<pre style="color:red;padding:32px;white-space:pre-wrap">ERRO: ' + e.message + '\n\n' + (e.error && e.error.stack ? e.error.stack : '') + '</pre>';
+      });
+      window.addEventListener('unhandledrejection', function(e) {
+        var msg = e.reason && e.reason.message ? e.reason.message : String(e.reason);
+        var stack = e.reason && e.reason.stack ? e.reason.stack : '';
+        document.body.innerHTML = '<pre style="color:red;padding:32px;white-space:pre-wrap">PROMISE REJEITADA: ' + msg + '\n\n' + stack + '</pre>';
+      });
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

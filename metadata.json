@@ -1,0 +1,5 @@
+{
+  "name": "Gerador de Relatório de Viagens IEQ",
+  "description": "Aplicativo para preenchimento e impressão de relatórios de viagens e reembolsos da IEQ.",
+  "requestFramePermissions": []
+}
